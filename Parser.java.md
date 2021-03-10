@@ -1,5 +1,5 @@
 Parser de PDDL. 
-[domain.y]
+[[domain.y]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y#compila%C3%A7%C3%A3o)
 
 # Funções
 ## void main(String args[])
