@@ -36,7 +36,7 @@ objeto_pddl.planTest();
 
 O método de relatório usa o arquivo ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template) como base para gerar um relatório LaTeX. 
 
-**Exemplo 2**
+**Exemplo**
 ```
 String arquivo_output = "output.tex"
 objeto_pddl.valOut()
