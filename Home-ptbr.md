@@ -1,6 +1,3 @@
-# PDDL-plan-validator
-Java PDDL parser/validator
-
 ## Compilação 
 
 - ## Com Gradle 
