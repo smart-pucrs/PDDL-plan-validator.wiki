@@ -7,9 +7,9 @@ Objetos de pddl.
   Arruma erros de letras maiusculas/minusculas no plano.
 ## Object[] tryPlan()
   Tenta aplicar o plano, retorna um objeto com o resultado.
-  * Null -------------------> O plano não teve nenhum erro.
-  * [Ação | Null] ----------> Erro nos parâmetros da ação. 
-  * [Ação | [List | List]] -> Ação não aplicável, retorna a lista de predicados positivos não presentes e uma lista de predicados negativos presentes.
+  * Null ---------------------> O plano não teve nenhum erro.
+  * [Ação | Null] ------------> Erro nos parâmetros da ação. 
+  * [Ação | [pList | nList]] -> Ação não aplicável, retorna a lista de predicados positivos não presentes e uma lista de predicados negativos presentes.
 ## void planTest()
   Testa o plano e imprime o resultado para o console. 
 ## void valOut(String outN)
