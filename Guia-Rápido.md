@@ -1,4 +1,4 @@
-#Implementação 
+# Implementação 
 Para o uso básico do programa só é necessário a implementação de alguns métodos simples, que podem ser divididos em duas partes.
 
 ## 1. Leitura 
@@ -12,11 +12,11 @@ String arquivo_problema = "problem.pddl";
 String arquivo_plano = "plan.pddl";
 
 //processa o dominio
-PDDL objeto_pddl = parseDomain(arquivo_dominio);
+PDDL objeto_pddl = parseDomain( arquivo_dominio );
 //processa o problema
-parseProblem(objeto_pddl , arquivo_problema);
+parseProblem( objeto_pddl , arquivo_problema );
 //processa o plano
-parsePlan(objeto_pddl , arquivo_plano);
+parsePlan( objeto_pddl , arquivo_plano );
 ```
 
 ## 2. Validação
@@ -26,20 +26,34 @@ O método de terminal usa prints para imprimir as informações necessárias.
 
 **Exemplo**
 ```
-//Imprime os dados do domínio para o terminal
-objeto_pddl.printTest();
-//Imprime os dados do problema e plano para o terminal
-objeto_pddl.printTest2();
-//Testa o plano e imprime erros para o terminal
-objeto_pddl.planTest();
+//verifica se tem erros nos arquivos pddl 
+boolean sem_erros = !pddl_object.checkA()
+if(sem_erros){
+	//Imprime os dados do domínio para o terminal
+	objeto_pddl.printTest();
+	//Imprime os dados do problema e plano para o terminal
+	objeto_pddl.printTest2();
+	//Testa o plano e imprime erros para o terminal
+	objeto_pddl.planTest();
+}
 ```
 
 O método de relatório usa o arquivo ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template) como base para gerar um relatório LaTeX. 
 
 **Exemplo**
 ```
-String arquivo_output = "output.tex"
-objeto_pddl.valOut()
+//verifica se tem erros nos arquivos pddl 
+boolean sem_erros = !pddl_object.checkA()
+if(sem_erros){
+	//nome do arquivo LaTeX a ser gerado
+	String arquivo_output = "output.tex"
+	//valida o plano e escreve o resultado formatado para o arquivo
+	objeto_pddl.valOut( arquivo_output )
+}
 ```
 
-#Recompilação 
+# Modificando arquivos
+
+O programa usa 3 arquivos que foram gerados automaticamente, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) e ParserVal.java, e Yylex.java. Modificações devem ser feitas nos arquivos de origem ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) e [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex), respectivamente) para prevenir erros na leitura de arquivos e para facilitar futuras modificações ao código. 
+
+Todos os outros arquivos podem ser modificados diretamente. 
