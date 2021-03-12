@@ -1,8 +1,9 @@
 # Implementation
-Basic usage only requires the implementation of a few basic parsing functions and validation methods. 
+Basic usage only requires the implementation of a few parsing functions and validation methods. 
 
 ## 1. Parsing. 
-Parsing requires using the [Parser](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java) functions to create and initialize a [PDDL](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/PDDL.java) object from the pddl files. 
+Parsing requires using the [Parser](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java) functions to create and initialize a [PDDL](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/PDDL.java) object from pddl files. 
+
 **Example**
 ```
 //pddl files
@@ -11,11 +12,11 @@ String problem_file = "problem.pddl";
 String plan_file = "plan.pddl";
 
 //parses the domain
-PDDL pddl_object = parseDomain(domain_file );
+PDDL pddl_object = parseDomain( domain_file );
 //parses the problem
-parseProblem(pddl_object, problem_file );
+parseProblem( pddl_object, problem_file );
 //parses the plan
-parsePlan(pddl_object, plan_file);
+parsePlan( pddl_object, plan_file );
 ```
 
 ## 2. Validation
@@ -37,16 +38,22 @@ if(no_errors){
 }
 ```
 
-The report method uses the template ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template) file to generate a LaTeX report.
+The report method uses the template file ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template) to generate a LaTeX report.
 
 **Example**
 ```
-String output_file = "output.tex"
-pddl_object.valOut(output_file )
+//checks for errors 
+boolean no_errors = !pddl_object.checkA()
+if(no_errors){
+	//latex output file
+	String output_file = "output.tex"
+	//validates the plan and outputs the result
+	pddl_object.valOut(output_file )
+}
 ```
 
 # Modifying files 
 
-The program relies on 3 automatically generated java files, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) and ParserVal.java, and Yylex.java. These files should be modified at the source files([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) and [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex) respectively) to prevent parsing bugs and to facilitate further modifications. 
+The program relies on 3 automatically generated java files, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) and ParserVal.java, and Yylex.java. These files should be modified at the source files ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) and [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex), respectively) to prevent parsing bugs and to facilitate further modifications. 
 
 All other files can be modified directly. 
