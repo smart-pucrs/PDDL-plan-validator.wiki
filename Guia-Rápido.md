@@ -2,7 +2,7 @@
 Para o uso básico do programa só é necessário a implementação de alguns métodos simples, que podem ser divididos em duas partes.
 
 ## 1. Leitura 
-A leitura requer o uso das funções do arquivo [Parser](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java) para criar e inicializar um objeto [PDDL](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/PDDL.java) a partir de arquivos de domínio, problema, e plano pddl. 
+A leitura requer o uso das funções do arquivo [Parser](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java) para criar e inicializar um objeto [PDDL](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/PDDL.java-%5Bpt-br%5D) a partir de arquivos de domínio, problema, e plano pddl. 
 
 **Exemplo**
 ```
