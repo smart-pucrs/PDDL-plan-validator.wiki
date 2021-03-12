@@ -1,22 +1,22 @@
-Objetos de pddl. 
+pddl object. 
 
-# Funções
+# Methods
 ## boolean goalAchieved()
-  Verifica se o goal foi completo.
+  Tests if the goal has been achieved by the current state. 
 ## void fixPlanCase()
-  Arruma erros de letras maiusculas/minusculas no plano.
-## Object[] tryPlan()
-  Tenta aplicar o plano, retorna um objeto com o resultado.
-  * Null -------------------> O plano não teve nenhum erro.
-  * [Ação | Null] ----------> Erro nos parâmetros da ação. 
-  * [Ação | [List | List]] -> Ação não aplicável, retorna a lista de predicados positivos não presentes e uma lista de predicados negativos presentes.
+  Fixes case differences between the plan and the domain actions and problem objects. 
+## Object[] tryPlan(boolean print)
+  Tries to apply the plan and returns an object with the result. If print is true it prints each action to the terminal.
+  * Null -----------------------> All actions were applied successfully. 
+  * [Action | Null] ------------> Action "Action" was invalid.
+  * [Action | [pList | nList]] -> Action "Action" wasn't applicable, second object is a pair of two lists, the list of all positive requirements not present in the current state, and all the negative requirements present. 
 ## void planTest()
-  Testa o plano e imprime o resultado para o console. 
+  Verbose tryPlan, prints errors to the terminal. 
 ## void valOut(String outN)
-  Gera um arquivo latex "outN" a partir do do arquivo template "String template" (por padrão é um arquivo sem extensão template). Por padrão esse arquivo contém o nome do problema e domínio, os arquivos, e o resultado do plano.
+  Generates a LaTeX file "outN" based on the hardcoded template file "String template" (by default it points to the "template" file). By default the file contains the name of the problem, domain, files, and a report on the plan.
 ## void printTest()
-  Imprime o domínio para o console.
+  Prints the domain. 
 ## void PrintTest2()
-  Imprime o problema e plano para o console.
+  Prints the problem and plan. 
 ## void test()
-  Imprime o estado atual.
+  Prints the current state. 
