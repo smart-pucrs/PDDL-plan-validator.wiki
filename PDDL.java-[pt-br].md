@@ -1,6 +1,6 @@
 Objetos de pddl. 
 
-# Funções
+# Metodos
 ## boolean goalAchieved()
   Verifica se o goal foi completo.
 ## void fixPlanCase()
@@ -13,7 +13,7 @@ Objetos de pddl.
 ## void planTest()
   Testa o plano e imprime o resultado para o console. 
 ## void valOut(String outN)
-  Gera um arquivo latex "outN" a partir do do arquivo template "String template" (por padrão é um arquivo sem extensão template). Por padrão esse arquivo contém o nome do problema e domínio, os arquivos, e o resultado do plano.
+  Gera um arquivo latex "outN" a partir do do arquivo template "String template" (por padrão é o arquivo "template"). Por padrão esse arquivo contém o nome do problema e domínio, os arquivos, e o resultado do plano.
 ## void printTest()
   Imprime o domínio para o console.
 ## void PrintTest2()
