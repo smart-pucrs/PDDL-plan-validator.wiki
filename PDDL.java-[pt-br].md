@@ -6,7 +6,7 @@ Objetos de pddl.
 ## void fixPlanCase()
   Arruma erros de letras maiusculas/minusculas no plano.
 ## Object[] tryPlan(boolean print)
-  Tenta aplicar o plano, retorna um objeto com o resultado. Se print for verdadeiro imprime cada ação para o terminal
+  Tenta aplicar o plano, retorna um objeto com o resultado. Se print for verdadeiro imprime cada ação para o terminal.
   * Null ---------------------> O plano não teve nenhum erro.
   * [Ação | Null] ------------> Erro nos parâmetros da ação. 
   * [Ação | [pList | nList]] -> Ação não aplicável, retorna a lista de predicados positivos não presentes e uma lista de predicados negativos presentes.
