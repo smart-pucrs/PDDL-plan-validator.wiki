@@ -1,21 +1,24 @@
+Template file, used to generate the LaTeX report. 
 
-Arquivo de template, usado para o output latex. 
-Lista de palavras que são substituidas
-  * %!name!% ---------> Nome do programa
-	* %!domain!% -------> Nome do domínio
-	* %!problem!% ------> Nome do problema
-	* %!domainFile!% ---> Arquivo de domínio
-	* %!problemFile!% --> Arquivo de problema
-	* %!planFile!% -----> Arquivo de plano
+Keyword:
 
-	* %!plan!% ---------> Repete a linha e substitui por cada ação do plano
-	* %!planNum!% ------> Numero da ação atual, deve estar na mesma linha
+  Words:
+  * %!name!% ---------> Program name
+  * %!domain!% -------> Domain name 
+  * %!problem!% ------> Problem name
+  * %!domainFile!% ---> Domain file
+  * %!problemFile!% --> Problem file
+  * %!planFile!% -------> Plan file
 
-	* %!val!% ----------> Repete até o endval para cada ação aplicada, substitui o val por cada ação
-	* %!valNum!% -------> Número da ação, deve estar na mesma linha
-	* %!valP!% ---------> Resultado (erros, predicados aplicados), repete para cada erro/predicado 
-	* %!endVal!% -------> Demarca o fim, a linha é ignorada 
+  Plan:
+  * %!plan!% ---------> Action. Repeats line for every action in the plan.
+  * %!planNum!% ---> Number of the current action. Must be in the same line.
 
-	* %!goalAchieved!% -> String se o objetivo foi atingido
+  Validation:
+  * %!val!% -----------> Action. Repeats until endval for each action applied. 
+  * %!valNum!% -----> Number of the current action. Must be in the same line.
+  * %!valP!% ---------> Result (errors, resulting predicates). Repeats current line for each error/predicate. 
+  * %!endVal!% ------> End of section. Line is ignored. 
 
-[exemp]
+  Goal:
+  * %!goalAchieved!% -> Goal achieved string. 
