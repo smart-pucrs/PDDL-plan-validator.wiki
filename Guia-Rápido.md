@@ -54,6 +54,6 @@ if(sem_erros){
 
 # Modificando arquivos
 
-O programa usa 3 arquivos que foram gerados automaticamente, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) e ParserVal.java, e Yylex.java. Modificações devem ser feitas nos arquivos de origem ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) e [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex), respectivamente) para prevenir erros na leitura de arquivos e para facilitar futuras modificações ao código. 
+O programa usa 3 arquivos que foram gerados automaticamente, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) e ParserVal.java, e Yylex.java. Modificações devem ser feitas nos arquivos de origem ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) e [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex-%5Bpt-br%5D#compila%C3%A7%C3%A3o), respectivamente) para prevenir erros na leitura de arquivos e para facilitar futuras modificações ao código. 
 
 Todos os outros arquivos podem ser modificados diretamente. 
