@@ -2,7 +2,7 @@
 Para o uso básico do programa só é necessário a implementação de alguns métodos simples, que podem ser divididos em duas partes.
 
 ## 1. Leitura 
-A leitura requer o uso das funções do arquivo [Parser](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java) para criar e inicializar um objeto [PDDL](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/PDDL.java-%5Bpt-br%5D) a partir de arquivos de domínio, problema, e plano pddl. 
+A leitura requer o uso das funções do arquivo [Parser](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java-%5Bpt-br%5D) para criar e inicializar um objeto [PDDL](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/PDDL.java-%5Bpt-br%5D) a partir de arquivos de domínio, problema, e plano pddl. 
 
 **Exemplo**
 ```
@@ -27,7 +27,7 @@ O método de terminal usa prints para imprimir as informações necessárias.
 **Exemplo**
 ```
 //verifica se tem erros nos arquivos pddl 
-boolean sem_erros = !pddl_object.checkA()
+boolean sem_erros = !pddl_object.checkA();
 if(sem_erros){
 	//Imprime os dados do domínio para o terminal
 	objeto_pddl.printTest();
@@ -38,22 +38,22 @@ if(sem_erros){
 }
 ```
 
-O método de relatório usa o arquivo ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template) como base para gerar um relatório LaTeX. 
+O método de relatório usa o arquivo ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template-%5Bpt-br%5D) como base para gerar um relatório LaTeX. 
 
 **Exemplo**
 ```
 //verifica se tem erros nos arquivos pddl 
-boolean sem_erros = !pddl_object.checkA()
+boolean sem_erros = !pddl_object.checkA();
 if(sem_erros){
 	//nome do arquivo LaTeX a ser gerado
-	String arquivo_output = "output.tex"
+	String arquivo_output = "output.tex";
 	//valida o plano e escreve o resultado formatado para o arquivo
-	objeto_pddl.valOut( arquivo_output )
+	objeto_pddl.valOut( arquivo_output );
 }
 ```
 
 # Modificando arquivos
 
-O programa usa 3 arquivos que foram gerados automaticamente, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) e ParserVal.java, e Yylex.java. Modificações devem ser feitas nos arquivos de origem ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) e [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex-%5Bpt-br%5D#compila%C3%A7%C3%A3o), respectivamente) para prevenir erros na leitura de arquivos e para facilitar futuras modificações ao código. 
+O programa usa 3 arquivos que foram gerados automaticamente, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java-%5Bpt-br%5D) e ParserVal.java, e Yylex.java. Modificações devem ser feitas nos arquivos de origem ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y-%5Bpt-br%5D#compila%C3%A7%C3%A3o) e [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex-%5Bpt-br%5D#compila%C3%A7%C3%A3o), respectivamente) para prevenir erros na leitura de arquivos e para facilitar futuras modificações ao código. 
 
 Todos os outros arquivos podem ser modificados diretamente. 
