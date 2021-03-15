@@ -1,6 +1,6 @@
 Template file, used to generate the LaTeX report. 
 
-Keyword:
+Keywords:
 
   Words:
   * %!name!% ---------> Program name
