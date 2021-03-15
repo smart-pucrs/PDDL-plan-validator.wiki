@@ -27,7 +27,7 @@ The terminal method uses prints to output the information straight to the termin
 **Example**
 ```
 //checks for errors 
-boolean no_errors = !pddl_object.checkA()
+boolean no_errors = !pddl_object.checkA();
 if(no_errors){
 	//Prints the domain
 	pddl_object.printTest();
@@ -43,17 +43,17 @@ The report method uses the template file ["template"](https://github.com/smart-p
 **Example**
 ```
 //checks for errors 
-boolean no_errors = !pddl_object.checkA()
+boolean no_errors = !pddl_object.checkA();
 if(no_errors){
 	//latex output file
-	String output_file = "output.tex"
+	String output_file = "output.tex";
 	//validates the plan and outputs the result
-	pddl_object.valOut(output_file )
+	pddl_object.valOut(output_file );
 }
 ```
 
 # Modifying files 
 
-The program relies on 3 automatically generated java files, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) and ParserVal.java, and Yylex.java. These files should be modified at the source files ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y-%5Bpt-br%5D) and [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex), respectively) to prevent parsing bugs and to facilitate further modifications. 
+The program relies on 3 automatically generated java files, [Parser.java](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Parser.java#modifying) and ParserVal.java, and Yylex.java. These files should be modified at the source files ([Domain.y](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y) and [Domain.flex](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.flex), respectively) to prevent parsing bugs and to facilitate further modifications. 
 
 All other files can be modified directly. 
