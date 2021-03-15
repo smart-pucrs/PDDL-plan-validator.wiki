@@ -1,5 +1,3 @@
-### [[PT-BR]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Home-%5Bpt-br%5D)
-
 # Quick Start
 ### [Quick Start](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Quick-Start)
 
