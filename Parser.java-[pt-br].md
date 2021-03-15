@@ -8,7 +8,6 @@ Parser de PDDL.
 ## void main(String args[])
   Função de demonstração. 
   Processa o problema e plano localizados na pasta /test, imprime o dominio para o console, e gera um arquivo latex "out" com o output. 
-  O output pode ser gerado para o console trocando a linha "pddl.valOut("out");" por "pddl.planTest();" e recompilando o arquivo.
 ## PDDL parseDomain(String filename)
   Processa o arquivo de domínio pddl "filename" e retorna um objecto PDDL.
 ## void parseProblem(PDDL domain, String filename)
