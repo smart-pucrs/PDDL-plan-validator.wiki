@@ -1,16 +1,17 @@
-Parser de PDDL. 
+PDDL parser. 
 
-[[domain.y]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y#compila%C3%A7%C3%A3o)
+# Modifying
 
-# Funções
+### ↳ [[Modifying]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y#compiling)
+
+# Function
 ## void main(String args[])
-  Função de demonstração. 
-  Processa o problema e plano localizados na pasta /test, imprime o dominio para o console, e gera um arquivo latex "out" com o output. 
-  O output pode ser gerado para o console trocando a linha "pddl.valOut("out");" por "pddl.planTest();" e recompilando o arquivo.
+  Demo function. 
+  Parses the problem and plan in the /test folder, prints the domain to the terminal, and output a LaTeX report to the file "out".
 ## PDDL parseDomain(String filename)
-  Processa o arquivo de domínio pddl "filename" e retorna um objecto PDDL.
+  Parses the pddl domain [filename] and returns a PDDL object.
 ## void parseProblem(PDDL domain, String filename)
-  Processa o arquivo de problema pddl "filename" e configura o problema no pddl "domain". 
-  Requer um pddl com domínio já configurado. Problemas inválidos ou de domínios diferentes podem gerar erros. 
+  Parses the pddl problem [filename] and saves it to the PDDL object. 
+  It requires a PDDL object with a domain. 
 ## void parsePlan(PDDL domain, String filename)
-  Processa o arquivo de plano pddl "filename" e configura o plano no pddl "domain".
+  Parses the pddl plan [filename] and saves it to the PDDL object. 
