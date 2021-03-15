@@ -1,6 +1,8 @@
 Parser de PDDL. 
 
-[[domain.y]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y#compila%C3%A7%C3%A3o)
+# Modificações
+
+### ↳ [[Modificações]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/domain.y-%5Bpt-br%5D#compila%C3%A7%C3%A3o)
 
 # Funções
 ## void main(String args[])
@@ -14,3 +16,4 @@ Parser de PDDL.
   Requer um pddl com domínio já configurado. Problemas inválidos ou de domínios diferentes podem gerar erros. 
 ## void parsePlan(PDDL domain, String filename)
   Processa o arquivo de plano pddl "filename" e configura o plano no pddl "domain".
+
