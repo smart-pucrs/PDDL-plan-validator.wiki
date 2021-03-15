@@ -1,3 +1,5 @@
+### [[EN]](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Home)
+
 # Guia Rápido
 ### [Guia Rápido](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Guia-Rápido)
 
