@@ -16,7 +16,7 @@ Objetos de pddl.
   Gera um arquivo LaTeX [outN] a partir do arquivo template [String template] (por padrão é o arquivo ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template-%5Bpt-br%5D)). Por padrão esse arquivo contém o nome do problema e domínio, os arquivos, e o resultado do plano.
 ## void printDomain()
   Imprime o domínio para o console.
-## void printPS()
+## void printProbPl()
   Imprime o problema e plano para o console.
 ## void printState()
   Imprime o estado atual.
