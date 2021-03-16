@@ -30,9 +30,9 @@ O método de terminal usa prints para imprimir as informações necessárias.
 boolean sem_erros = !pddl_object.checkA();
 if(sem_erros){
 	//Imprime os dados do domínio para o terminal
-	objeto_pddl.printTest();
+	objeto_pddl.printDomain();
 	//Imprime os dados do problema e plano para o terminal
-	objeto_pddl.printTest2();
+	objeto_pddl.printProbPl();
 	//Testa o plano e imprime erros para o terminal
 	objeto_pddl.planTest();
 }
