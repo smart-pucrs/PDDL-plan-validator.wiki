@@ -14,9 +14,9 @@ pddl object.
   Verbose tryPlan, prints errors to the terminal. 
 ## void valOut(String outN)
   Generates a LaTeX file [outN] based on the hardcoded template file [String template] (by default it points to the ["template"](https://github.com/smart-pucrs/PDDL-plan-validator/wiki/Template) file). By default the file contains the name of the problem, domain, files, and a report on the plan.
-## void printTest()
+## void printDomain()
   Prints the domain. 
-## void PrintTest2()
+## void printPS()
   Prints the problem and plan. 
-## void test()
+## void printState()
   Prints the current state. 
