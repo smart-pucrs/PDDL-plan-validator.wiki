@@ -30,9 +30,9 @@ The terminal method uses prints to output the information straight to the termin
 boolean no_errors = !pddl_object.checkA();
 if(no_errors){
 	//Prints the domain
-	pddl_object.printTest();
+	pddl_object.printDomain();
 	//Prints the domain and plan
-	pddl_object.printTest2();
+	pddl_object.printProbPl();
 	//Applies the plan and prints any errors
 	pddl_object.planTest();
 }
